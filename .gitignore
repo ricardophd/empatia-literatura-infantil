@@ -1,0 +1,24 @@
+# === Datos identificables (NUNCA versionar) ===
+# Los microdatos crudos contienen nombres de estudiantes menores de edad.
+data_raw/*.csv
+data_raw/*.xlsx
+data_raw/*.R
+
+# === Dependencias ===
+node_modules/
+package-lock.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# === Artefactos temporales ===
+*.pdf.tmp
+~$*
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Conversión temporal a PDF/imagen usada solo para verificación visual
+*.pdf
+!report/*.pdf

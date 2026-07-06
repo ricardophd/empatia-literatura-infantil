@@ -1,0 +1,8 @@
+{
+  "name": "empatia-literatura-infantil",
+  "version": "1.0.0",
+  "description": "Analisis pretest-postest del efecto de una intervencion de literatura infantil sobre la empatia (Escala de Bryant).",
+  "scripts": {
+    "reporte": "node src/03_reporte.js"
+  },
+  "lic
